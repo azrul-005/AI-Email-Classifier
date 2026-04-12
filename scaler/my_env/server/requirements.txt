@@ -1,0 +1,4 @@
+openenv-core[core]>=0.2.2
+uvicorn[standard]>=0.30.1
+fastapi>=0.111.0
+pydantic>=2.7.1
